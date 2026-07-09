@@ -1,7 +1,0 @@
-"use strict";
-Object.defineProperty(exports,"_esModule", {value: true})
-exports.sum = sum;
-export function sum(a, b) {
-    console.log('Dentro do escopo de módulo');
-    return { result: a + b };
-}
