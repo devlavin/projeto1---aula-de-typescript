@@ -1,3 +1,3 @@
-APRENDENDO TYPESCRIPT
+APRENDIZADO TYPESCRIPT
 
-Aqui está a minha evolução estudando Typescrit
+Aulas de TypeScript concluidas. Achei dificil e confuso no começo mas ajuda muito. Acabei gostando depois.
